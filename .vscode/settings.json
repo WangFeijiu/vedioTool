@@ -1,0 +1,9 @@
+{
+    "workbench.colorCustomizations": {
+        "editorCursor.foreground": "#FF0000",
+        "terminalCursor.foreground": "#FF0000",
+        "activityBar.background": "#391279",
+        "titleBar.activeBackground": "#5019A9",
+        "titleBar.activeForeground": "#FDFCFF"
+    }
+}
